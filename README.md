@@ -23,4 +23,4 @@ The **Parking Slot System** is an Arduino-based project designed to monitor and 
 4. The exit ultrasonic sensor detects an outgoing vehicle.
 5. The available slot count increases when a vehicle exits.
 6. The LCD displays the current number of available parking spaces.
-7. When all parking spaces are occupied, the LCD displays "Parking Full".
+7. When all parking spaces are occupied, the LCD displays "SORRY :( Parking Full".
