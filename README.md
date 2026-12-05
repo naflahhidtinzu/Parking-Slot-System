@@ -1,4 +1,4 @@
-# Parking Slot System Using Arduino UNO
+# Parking Slot System Using Ultrasonic Sensor HY-SRF05 and SERVO SG90
 
 ## Project Description
 
